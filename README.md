@@ -1,12 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 와일드 헤이븐 디자인 시안
 
-# Run and deploy your AI Studio app
+야생동물 보호구역을 복원하는 방치형 게임 **와일드 헤이븐**의 화면을 새로 잡으려고 Google AI Studio에서 뽑은 Jetpack Compose 시안입니다. 실제 앱이 아니라 색·글자·배치를 참고하는 용도입니다.
 
-This contains everything you need to run your app locally.
+- 실제 앱 저장소: [wild-haven-idle-android](https://github.com/jeiel85/wild-haven-idle-android)
+- 앱 소개 페이지: <https://jeiel85.github.io/wild-haven-idle-android/>
 
-View your app in AI Studio: https://ai.studio/apps/5a24f8f9-3e7d-49eb-a209-76f5e30119a9
+아래는 AI Studio가 만든 실행 안내입니다.
 
 ## Run Locally
 
